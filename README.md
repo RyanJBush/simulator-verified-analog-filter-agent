@@ -34,7 +34,7 @@ if ($LASTEXITCODE -ne 0) { throw "Python dependency installation failed" }
 if ($LASTEXITCODE -ne 0) { throw "ngspice DLL installation failed" }
 ```
 
-PySpice uses the native shared library to simulate the circuit. If you already have ngspice 34 installed separately, set `NGSPICE_LIBRARY_PATH` to the full path to its 64-bit DLL. The [short baseline demo](#shorter-demonstrations) works with just Python and ngspice.
+The installer places the ngspice shared library and its support files in PySpice’s package directory. With these dependencies installed, you can run the [short baseline demo](#shorter-demonstrations) before setting up Ollama.
 
 **2. Check the model and run.** Start the local Ollama service. If the model is missing, run `ollama pull qwen3:4b`. The tag can change upstream. The official mode requires the exact digest `359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7`. A digest mismatch requires a copy of the recorded model for an exact reproduction. [Freeze manifest](freeze.json)
 
