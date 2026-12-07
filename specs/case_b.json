@@ -1,0 +1,9 @@
+{
+  "fc_target_hz": 1000,
+  "fc_tol_frac": 0.01,
+  "fs_hz": 2000,
+  "a_min_db": 15,
+  "peak_max_db": 1,
+  "sim_budget": 30,
+  "attempt_cap": 90
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+/trace.jsonl
+/agent_trace.jsonl
+
+# Local environments and fresh comparison runs
+.venv/
+.env
+.env.*
+/results/*
+!/results/official/

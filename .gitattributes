@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+specs/*.json text eol=lf
+*.md text eol=lf
+# Keep archived bytes, including CRLF and UTF-16 logs used by evidence checksums.
+freeze.json -text
+evidence/** -text
+results/official/** -text

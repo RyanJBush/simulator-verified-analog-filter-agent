@@ -1,0 +1,12 @@
+spec      fc=1000 Hz +/-1%  fs=2000 Hz  A_min=15 dB  P_max=1 dB  seed=2
+first     attempt 1: R1=1.0k R2=1.0k C1=1.0n C2=1.0n  V=9904
+start     R1=1.0k R2=1.0k C1=1.0n C2=1.0n  V=9904
+selected  R1=1.0k R2=1.0k C1=1.0n C2=1.0n
+cutoff    > 100000 Hz (> +9900%) [half-power -3.0103 dB]  status=ABOVE_SWEEP
+stopband  A(2000 Hz)=0.00137 dB
+peaking   0.00000 dB (lower bound)
+budget    sim_calls=1/30  attempts=5  cache_hits=4  sim_errors=0  infra_retries=0  ngspice_invocations=1
+verify    verify_calls=1  match=yes
+llm       invalid_parse=0  invalid_llm=0  timeouts=0  server_retries=0
+time      wall=4.5s  llm=4.0s  sim=0.3s  verify=0.2s
+result    FAIL (STALLED)

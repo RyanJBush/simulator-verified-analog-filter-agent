@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "exit_code": 1,
+    "seconds": 9.57919970000512,
+    "status": "BUDGET_EXHAUSTED",
+    "matches_m1_trace": true
+  },
+  "agent": {
+    "exit_code": 1,
+    "seconds": 129.48580639998545
+  },
+  "runs_per_method": 20,
+  "cap_hours": 30,
+  "per_run": {
+    "baseline_measured_s": 9.57919970000512,
+    "agent_measured_s": 129.48580639998545,
+    "agent_budget_fill_s": 2319.5618410987663,
+    "agent_timeout_worst_s": 10808.394961099606,
+    "llm_s_per_request": 25.67963199999067,
+    "sim_s_per_call": 0.25200879998737946,
+    "fill_attempts": 90
+  },
+  "totals": {
+    "baseline_h": 0.05321777611113955,
+    "agent_measured_h": 0.7193655911110303,
+    "agent_budget_fill_h": 12.886454672770924,
+    "agent_timeout_worst_h": 60.046638672775586,
+    "expected_compute_h": 12.939672448882064,
+    "worst_compute_h": 60.099856448886726
+  }
+}

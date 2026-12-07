@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "check": "all 40 runs present",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "results.csv matches the traces",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "counters, budgets, exit codes, verification",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "agent prompts rebuilt, hash-matched and leak-free",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "Case C: no PASS and in-tolerance A under the bound",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "oracle labels and confirmations",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "seed-1 plots",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "freeze, model digest and git state",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "competitor code never imports evaluation code",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "agent seed-1 traces replay with fresh ngspice",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "check": "baseline case A seed 1 reruns identically",
+      "ok": true,
+      "problems": []
+    }
+  ],
+  "excluded": []
+}

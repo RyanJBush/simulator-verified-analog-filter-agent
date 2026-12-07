@@ -1,0 +1,169 @@
+{
+  "case": "c",
+  "declared_label": "PROVABLY_INFEASIBLE",
+  "derived_label": "PROVABLY_INFEASIBLE",
+  "grid_size": 1327104,
+  "analytic_pass_count": 0,
+  "analytic_pass_fraction": 0.0,
+  "confirmations_passed": 0,
+  "confirmations": [
+    {
+      "parts": [
+        "43k",
+        "56k",
+        "8.2n",
+        "2.2n"
+      ],
+      "analytic": {
+        "fc_hz": 951.3757416018636,
+        "A": 16.214714637443592,
+        "P": 1.0024289039769052,
+        "V": 1.9308573581623745,
+        "margin": -1.9284284541854693
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 951.3558455692671,
+        "fc_3db_hz": 950.6924275030937,
+        "fc_err_pct": -4.864415443073289,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 16.214702659742375,
+        "P": 1.00238223723252,
+        "V": 1.9308146839850615,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": false
+      }
+    },
+    {
+      "parts": [
+        "56k",
+        "43k",
+        "8.2n",
+        "2.2n"
+      ],
+      "analytic": {
+        "fc_hz": 951.3757416018636,
+        "A": 16.214714637443592,
+        "P": 1.0024289039769052,
+        "V": 1.9308573581623745,
+        "margin": -1.9284284541854693
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 951.3558455692671,
+        "fc_3db_hz": 950.6924275030937,
+        "fc_err_pct": -4.864415443073289,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 16.214702659742375,
+        "P": 1.00238223723252,
+        "V": 1.9308146839850615,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": false
+      }
+    },
+    {
+      "parts": [
+        "4.3k",
+        "5.6k",
+        "82n",
+        "22n"
+      ],
+      "analytic": {
+        "fc_hz": 951.3757416018638,
+        "A": 16.214714637443596,
+        "P": 1.0024289039769065,
+        "V": 1.9308573581623747,
+        "margin": -1.9284284541854682
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 951.3558455692669,
+        "fc_3db_hz": 950.6924275030934,
+        "fc_err_pct": -4.864415443073311,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 16.214702659742375,
+        "P": 1.0023822372325215,
+        "V": 1.930814683985063,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": false
+      }
+    },
+    {
+      "parts": [
+        "5.6k",
+        "4.3k",
+        "82n",
+        "22n"
+      ],
+      "analytic": {
+        "fc_hz": 951.3757416018638,
+        "A": 16.214714637443596,
+        "P": 1.0024289039769065,
+        "V": 1.9308573581623747,
+        "margin": -1.9284284541854682
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 951.3558455692671,
+        "fc_3db_hz": 950.6924275030937,
+        "fc_err_pct": -4.864415443073289,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 16.214702659742375,
+        "P": 1.0023822372325215,
+        "V": 1.930814683985063,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": false
+      }
+    },
+    {
+      "parts": [
+        "4.7k",
+        "51k",
+        "47n",
+        "3.9n"
+      ],
+      "analytic": {
+        "fc_hz": 949.8579768374658,
+        "A": 16.305766978284613,
+        "P": 1.0477833483108512,
+        "V": 1.948701485466665,
+        "margin": -1.898077673905129
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 949.8361401621077,
+        "fc_3db_hz": 949.1829013089965,
+        "fc_err_pct": -5.01638598378924,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 16.305754254506745,
+        "P": 1.0477005662683503,
+        "V": 1.9490596781906167,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": false
+      }
+    }
+  ],
+  "min_V": 1.9308573581623745,
+  "case_c_bound_db": 16.237751873315375,
+  "max_A_within_cutoff_and_peaking": 16.153843509507308
+}

@@ -1,0 +1,9 @@
+spec      fc=1000 Hz +/-5%  fs=2000 Hz  A_min=22 dB  P_max=1 dB  seed=4
+start     R1=27k R2=75k C1=56n C2=10n  V=15.6332
+selected  R1=2.2k R2=20k C1=82n C2=10n
+cutoff    979.2986 Hz (-2.0701%) [half-power -3.0103 dB]  status=OK
+stopband  A(2000 Hz)=14.74935 dB
+peaking   0.45997 dB
+budget    sim_calls=30/30  attempts=43  cache_hits=13  sim_errors=0  infra_retries=0  ngspice_invocations=30
+verify    verify_calls=1  match=yes
+result    FAIL (BUDGET_EXHAUSTED)

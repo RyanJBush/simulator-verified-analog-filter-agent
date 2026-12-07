@@ -1,0 +1,9 @@
+spec      fc=1000 Hz +/-5%  fs=5000 Hz  A_min=25 dB  P_max=1 dB  seed=4
+start     R1=27k R2=75k C1=56n C2=10n  V=15.6332
+selected  R1=1.5k R2=20k C1=82n C2=10n
+cutoff    1045.8502 Hz (+4.5850%) [half-power -3.0103 dB]  status=OK
+stopband  A(5000 Hz)=27.69041 dB
+peaking   0.01591 dB
+budget    sim_calls=30/30  attempts=44  cache_hits=14  sim_errors=0  infra_retries=0  ngspice_invocations=30
+verify    verify_calls=1  match=yes
+result    PASS (first pass at call 30)

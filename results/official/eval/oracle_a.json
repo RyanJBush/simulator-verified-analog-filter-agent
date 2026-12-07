@@ -1,0 +1,167 @@
+{
+  "case": "a",
+  "declared_label": "FEASIBLE",
+  "derived_label": "FEASIBLE",
+  "grid_size": 1327104,
+  "analytic_pass_count": 4503,
+  "analytic_pass_fraction": 0.0033931025752314816,
+  "confirmations_passed": 5,
+  "confirmations": [
+    {
+      "parts": [
+        "3.0k",
+        "12k",
+        "47n",
+        "15n"
+      ],
+      "analytic": {
+        "fc_hz": 1000.3496887318322,
+        "A": 27.98182242357306,
+        "P": 3.07192181039803e-05,
+        "V": 0.0,
+        "margin": 0.9930062253633567
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 1000.3458266292142,
+        "fc_3db_hz": 999.1568884715052,
+        "fc_err_pct": 0.03458266292142298,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 27.98182359148763,
+        "P": 3.0716686178245756e-05,
+        "V": 0.0,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": true
+      }
+    },
+    {
+      "parts": [
+        "12k",
+        "3.0k",
+        "47n",
+        "15n"
+      ],
+      "analytic": {
+        "fc_hz": 1000.3496887318322,
+        "A": 27.98182242357306,
+        "P": 3.07192181039803e-05,
+        "V": 0.0,
+        "margin": 0.9930062253633567
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 1000.345826629214,
+        "fc_3db_hz": 999.156888471505,
+        "fc_err_pct": 0.034582662921400775,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 27.98182359148763,
+        "P": 3.071668618210305e-05,
+        "V": 0.0,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": true
+      }
+    },
+    {
+      "parts": [
+        "2.0k",
+        "13k",
+        "68n",
+        "15n"
+      ],
+      "analytic": {
+        "fc_hz": 999.8089869988808,
+        "A": 28.348686024347582,
+        "P": 0.009012849419204319,
+        "V": 0.0,
+        "margin": 0.9909871505807957
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 999.8068036325781,
+        "fc_3db_hz": 998.6630688172655,
+        "fc_err_pct": -0.01931963674219883,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 28.348686476580152,
+        "P": 0.009012723468789716,
+        "V": 0.0,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": true
+      }
+    },
+    {
+      "parts": [
+        "13k",
+        "2.0k",
+        "68n",
+        "15n"
+      ],
+      "analytic": {
+        "fc_hz": 999.8089869988808,
+        "A": 28.348686024347582,
+        "P": 0.009012849419204319,
+        "V": 0.0,
+        "margin": 0.9909871505807957
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 999.8068036325778,
+        "fc_3db_hz": 998.6630688172653,
+        "fc_err_pct": -0.019319636742221036,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 28.34868647658016,
+        "P": 0.009012723468783936,
+        "V": 0.0,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": true
+      }
+    },
+    {
+      "parts": [
+        "9.1k",
+        "24k",
+        "18n",
+        "6.8n"
+      ],
+      "analytic": {
+        "fc_hz": 999.2718497790244,
+        "A": 28.41563907506498,
+        "P": 0.01195631264057225,
+        "V": 0.0,
+        "margin": 0.9854369955804878
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 999.2639379075061,
+        "fc_3db_hz": 998.1302919213982,
+        "fc_err_pct": -0.07360620924938832,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 28.415639415796328,
+        "P": 0.011955394706347336,
+        "V": 0.0,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": true
+      }
+    }
+  ],
+  "min_V": 0.0
+}

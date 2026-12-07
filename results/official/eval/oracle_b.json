@@ -1,0 +1,167 @@
+{
+  "case": "b",
+  "declared_label": "FEASIBLE",
+  "derived_label": "FEASIBLE",
+  "grid_size": 1327104,
+  "analytic_pass_count": 40,
+  "analytic_pass_fraction": 3.0140817901234566e-05,
+  "confirmations_passed": 5,
+  "confirmations": [
+    {
+      "parts": [
+        "27k",
+        "36k",
+        "12n",
+        "3.3n"
+      ],
+      "analytic": {
+        "fc_hz": 1003.5812792790093,
+        "A": 15.134094587983856,
+        "P": 0.9276002231376691,
+        "V": 0.0,
+        "margin": 0.04469819599461881
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 1003.56064575527,
+        "fc_3db_hz": 1002.8510290194166,
+        "fc_err_pct": 0.3560645755269931,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 15.13408488198806,
+        "P": 0.9275997633784238,
+        "V": 0.0,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": true
+      }
+    },
+    {
+      "parts": [
+        "36k",
+        "27k",
+        "12n",
+        "3.3n"
+      ],
+      "analytic": {
+        "fc_hz": 1003.5812792790093,
+        "A": 15.134094587983856,
+        "P": 0.9276002231376691,
+        "V": 0.0,
+        "margin": 0.04469819599461881
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 1003.56064575527,
+        "fc_3db_hz": 1002.8510290194166,
+        "fc_err_pct": 0.3560645755269931,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 15.13408488198806,
+        "P": 0.9275997633784238,
+        "V": 0.0,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": true
+      }
+    },
+    {
+      "parts": [
+        "5.1k",
+        "16k",
+        "47n",
+        "10n"
+      ],
+      "analytic": {
+        "fc_hz": 996.676451664828,
+        "A": 15.131735777223806,
+        "P": 0.8409508160369634,
+        "V": 0.0,
+        "margin": 0.04391192574126871
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 996.6557457071672,
+        "fc_3db_hz": 995.9287122415806,
+        "fc_err_pct": -0.33442542928328045,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 15.131727777104746,
+        "P": 0.8409161999557182,
+        "V": 0.0,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": true
+      }
+    },
+    {
+      "parts": [
+        "16k",
+        "5.1k",
+        "47n",
+        "10n"
+      ],
+      "analytic": {
+        "fc_hz": 996.676451664828,
+        "A": 15.131735777223806,
+        "P": 0.8409508160369634,
+        "V": 0.0,
+        "margin": 0.04391192574126871
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 996.655745707167,
+        "fc_3db_hz": 995.9287122415803,
+        "fc_err_pct": -0.33442542928330266,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 15.131727777104746,
+        "P": 0.8409161999557164,
+        "V": 0.0,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": true
+      }
+    },
+    {
+      "parts": [
+        "5.6k",
+        "8.2k",
+        "56n",
+        "15n"
+      ],
+      "analytic": {
+        "fc_hz": 1005.28716084312,
+        "A": 15.143681478780849,
+        "P": 0.9563195433371523,
+        "V": 0.0,
+        "margin": 0.0436804566628477
+      },
+      "ngspice": {
+        "status": "OK",
+        "fc_hz": 1005.2633200853237,
+        "fc_3db_hz": 1004.556233102552,
+        "fc_err_pct": 0.5263320085323597,
+        "fc_bound": null,
+        "fc_err_bound": null,
+        "A": 15.143671212811817,
+        "P": 0.956192834784233,
+        "V": 0.0,
+        "P_lower_bound": false,
+        "V_lower_bound": false,
+        "PEAK_NEAR_LIMIT": false,
+        "RECROSS": false,
+        "passed": true
+      }
+    }
+  ],
+  "min_V": 0.0
+}

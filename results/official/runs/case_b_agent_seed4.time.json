@@ -1,0 +1,16 @@
+{
+  "wall_s": 5.001044900040142,
+  "exit_code": 1,
+  "started_utc": "2026-12-07T04:55:55+00:00",
+  "finished_utc": "2026-12-07T04:56:00+00:00",
+  "command": [
+    "-m",
+    "filter_design.agent",
+    "--spec",
+    "specs/case_b.json",
+    "--seed",
+    "4",
+    "--trace",
+    "results/official/runs/case_b_agent_seed4.jsonl"
+  ]
+}

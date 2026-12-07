@@ -1,0 +1,16 @@
+{
+  "wall_s": 8.003852499998175,
+  "exit_code": 1,
+  "started_utc": "2026-12-07T04:54:34+00:00",
+  "finished_utc": "2026-12-07T04:54:42+00:00",
+  "command": [
+    "-m",
+    "filter_design.baseline",
+    "--spec",
+    "specs/case_d.json",
+    "--seed",
+    "2",
+    "--trace",
+    "results/official/runs/case_d_baseline_seed2.jsonl"
+  ]
+}

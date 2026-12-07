@@ -1,0 +1,26 @@
+test_attempt_cap_and_stalled_search (eval.test_baseline.BudgetAcceptance.test_attempt_cap_and_stalled_search) ... ok
+test_bad_specs_exit_two (eval.test_baseline.BudgetAcceptance.test_bad_specs_exit_two) ... ok
+test_failed_retry_on_last_call (eval.test_baseline.BudgetAcceptance.test_failed_retry_on_last_call) ... ok
+test_no_scored_candidate (eval.test_baseline.BudgetAcceptance.test_no_scored_candidate) ... ok
+test_real_cli_repeats_byte_identical_trace (eval.test_baseline.BudgetAcceptance.test_real_cli_repeats_byte_identical_trace) ... ok
+test_recovered_first_invocation (eval.test_baseline.BudgetAcceptance.test_recovered_first_invocation) ... ok
+test_recovered_last_call (eval.test_baseline.BudgetAcceptance.test_recovered_last_call) ... ok
+test_third_error_stops_before_next_retry (eval.test_baseline.BudgetAcceptance.test_third_error_stops_before_next_retry) ... ok
+test_verification_failures_and_retry (eval.test_baseline.BudgetAcceptance.test_verification_failures_and_retry) ... ok
+test_verification_flags_are_exact (eval.test_baseline.BudgetAcceptance.test_verification_flags_are_exact) ... ok
+test_50_fixed_grid_points (eval.test_physics.PhysicsAcceptance.test_50_fixed_grid_points) ... ok
+test_case_c_bound (eval.test_physics.PhysicsAcceptance.test_case_c_bound) ... ok
+test_dc_gain (eval.test_physics.PhysicsAcceptance.test_dc_gain) ... ok
+test_hand_tuples_and_cutoff_convention (eval.test_physics.PhysicsAcceptance.test_hand_tuples_and_cutoff_convention) ... ok
+test_out_of_sweep_fixtures (eval.test_physics.PhysicsAcceptance.test_out_of_sweep_fixtures) ... ok
+test_peak_sampling_near_limit (eval.test_physics.PhysicsAcceptance.test_peak_sampling_near_limit) ... ok
+test_short_sweep_and_recross_rejected (eval.test_physics.PhysicsAcceptance.test_short_sweep_and_recross_rejected) ... ok
+test_stop_between_log_grid_samples (eval.test_physics.PhysicsAcceptance.test_stop_between_log_grid_samples) ... ok
+test_component_validation (eval.test_prompt.PromptAcceptance.test_component_validation) ... ok
+test_detects_leak_and_preserves_self_proposal (eval.test_prompt.PromptAcceptance.test_detects_leak_and_preserves_self_proposal) ... ok
+test_public_fields_only (eval.test_prompt.PromptAcceptance.test_public_fields_only) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 29.870s
+
+OK

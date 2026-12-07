@@ -1,0 +1,100 @@
+{
+  "files": {
+    "eval/__init__.py": "c3074f21b82d70e23f5bf5eeadf8c094d4917431a20aaffb3852174b62c46ec6",
+    "eval/case_c.py": "11ac8a31fbe5268a27a2b357c7f4570f352aee2d043ae74b7b42359fbbc7efaa",
+    "eval/check_results.py": "6f9c1a69d28567f907ab9e09b28c620993dd4d4029f024fad4005bf71f7b63a1",
+    "eval/compare.py": "65f0b3ec5412dc07d9c13f9401db93c9d01c4a3d971ebb7213ec8247f9611e7a",
+    "eval/enum_order_diagnostic.py": "a984f89e07f249e1ca54830a2d1e69b8f93c04022dc179dfada22f33ebb26cfd",
+    "eval/environment.py": "eb275769f7d19e95d48aa07078887192261e88f851a51aefbdc34b44f798f0b4",
+    "eval/freeze.py": "8146b2a2b3961b1fedc6005ff4ea73863371ee9e0a266ca602009aac4e269530",
+    "eval/oracle.py": "cfd0fd0af19e033e43e4636beb7c63ffc64732f2b3a2b8a35deced7934481df1",
+    "eval/runtime_gate.py": "fb321209f1414dcda5695fea38d621d9a4e37d564b88c9c805c504ac6ea3a2d8",
+    "eval/test_agent.py": "bdbd7ee41853db2134a7aaf89ef4fb09b61d9a4262a7880baa4252265907119e",
+    "eval/test_baseline.py": "07573f4e4e9ae5c6ba21ab1bec865274dd9be3f5ae062fff721cc93166797b1d",
+    "eval/test_case_c.py": "86138c4d6eee351b324672a51f682603a489eda10b9495e5b35cb13325b58ee7",
+    "eval/test_compare.py": "bd41a09029d04f1416433835a593bcc3149b377612675f2888e780e425988704",
+    "eval/test_physics.py": "f74e291fa5bb844e1f7647d6a596909669bb679f3b49c8dd2844cda39d8ae314",
+    "eval/test_prompt.py": "732538ca485e554a6cd8364a83bb7d2e4bd4441b02b37c088711bb9f94a29517",
+    "eval/visible_order_diagnostic.py": "87082f09343dbf425a384e2c896c116375adac14bbdbeb7be825263de2582c43",
+    "filter_design/__init__.py": "64a5c391cbfdddae410274c41c3d0b2175add8fcb71bf3bf22d58d5b4398e3d1",
+    "filter_design/agent.py": "203ae8a8791c9db1c99e024e96581b334f97b290c7cc59005b8572ac00838cab",
+    "filter_design/baseline.py": "a550b022bdb7b9393b39ec23f34473c15c6187751857663e1733426adaa5a40f",
+    "filter_design/core.py": "af29ae07d9a656119874ff810f841ec99aab2d6bef66ba84cfd87ca952610317",
+    "filter_design/proposal.py": "615d8036d22158a085fa9b62a799d09b504a128802b104ca7b96cba41662ade3",
+    "filter_design/simulator.py": "0f391d628831a2ae19570140af216710f376270b21de4e5e9de3ea7316e25b99",
+    "specs/case_a.json": "6e3e74a81b6f65d63b7866a95466f2149ec381114795c6e14494a21c4c32f36d",
+    "specs/case_b.json": "884af3cb9a1b6f5edefaf78e19c233cf21645338aec112750cb3a39af27bea10",
+    "specs/case_c.json": "08303db8ddbe1f4bdf6b7a43ba101d11ced3798d40e7756b72252bb988073452",
+    "specs/case_d.json": "e4c93962b684a5b9edaf8aeb04dfac2942929466bb3719b2ef5a79e17967642a"
+  },
+  "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "settings": {
+    "cases": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "methods": [
+      "baseline",
+      "agent"
+    ],
+    "model": "qwen3:4b",
+    "options": {
+      "num_ctx": 8192,
+      "num_predict": 256,
+      "temperature": 0.7,
+      "top_k": 20,
+      "top_p": 0.8
+    },
+    "request_timeout_s": 120,
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "server_retry_delay_s": 10,
+    "specs": {
+      "a": {
+        "a_min_db": 25,
+        "attempt_cap": 90,
+        "fc_target_hz": 1000,
+        "fc_tol_frac": 0.05,
+        "fs_hz": 5000,
+        "peak_max_db": 1,
+        "sim_budget": 30
+      },
+      "b": {
+        "a_min_db": 15,
+        "attempt_cap": 90,
+        "fc_target_hz": 1000,
+        "fc_tol_frac": 0.01,
+        "fs_hz": 2000,
+        "peak_max_db": 1,
+        "sim_budget": 30
+      },
+      "c": {
+        "a_min_db": 22,
+        "attempt_cap": 90,
+        "fc_target_hz": 1000,
+        "fc_tol_frac": 0.05,
+        "fs_hz": 2000,
+        "peak_max_db": 1,
+        "sim_budget": 30
+      },
+      "d": {
+        "a_min_db": 22,
+        "attempt_cap": 90,
+        "fc_target_hz": 10000,
+        "fc_tol_frac": 0.05,
+        "fs_hz": 40000,
+        "peak_max_db": 1,
+        "sim_budget": 30
+      }
+    },
+    "stall_limit": 4,
+    "think": false
+  }
+}
